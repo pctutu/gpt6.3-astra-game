@@ -2,6 +2,8 @@
 
 # Turning Dreams into Playable Reality
 
+DEMO: https://xiaoyule.com
+
 We used to think that making a game meant learning how to program first.
 
 From visuals and characters to the way a game feels to play, every idea seemed to sit behind a wall of code. We had no programming experience and knew only a little Visual Basic. We understood a few variables and how buttons worked, but had no idea how to make a mech move across a battlefield, aim, and fight an opponent.
