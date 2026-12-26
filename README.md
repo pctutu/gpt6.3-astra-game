@@ -1,4 +1,5 @@
-<img width="900" height="466" alt="rift-arena" src="https://github.com/user-attachments/assets/c8dc320d-1b11-4643-9165-eeeda5549f8c" />
+<img width="1280" height="720" alt="01-midnight" src="https://github.com/user-attachments/assets/8bf2f708-7a60-4398-8b0b-da90bc98abce" />
+
 
 # Turning Dreams into Playable Reality
 
@@ -9,6 +10,9 @@ We used to think that making a game meant learning how to program first.
 From visuals and characters to the way a game feels to play, every idea seemed to sit behind a wall of code. We had no programming experience and knew only a little Visual Basic. We understood a few variables and how buttons worked, but had no idea how to make a mech move across a battlefield, aim, and fight an opponent.
 
 Then GPT-6.3 Astra came along. We didn’t start by studying a mountain of code. Instead, we described what we could picture: a mech combat game where players could choose a mech, move and shoot across the battlefield, and feel the pressure of an approaching enemy. GPT-6.3 Astra helped us break those rough ideas into parts we could build, then work through them step by step.
+
+<img width="900" height="466" alt="rift-arena" src="https://github.com/user-attachments/assets/c8dc320d-1b11-4643-9165-eeeda5549f8c" />
+
 
 First, we put a mech on screen. Then we made it move, turn, and attack. After that, we added enemies, environments, menus, and combat feedback. Whenever the result differed from what we imagined, we described the problem, adjusted our instructions, and tried again. When the code failed, we explained the error and what we were seeing. AI helped us understand the cause and where to start fixing it.
 
